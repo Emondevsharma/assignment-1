@@ -1,0 +1,22 @@
+body{
+    margin:0;
+}
+nav{
+    max-width: 1600px;
+    height: 92px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:auto;
+}
+nav img{
+    padding: 16px 346px 16px 120px;
+}
+nav div{
+    font-family: 'Arial', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #333333;
+    margin-right: 40px;
+}
