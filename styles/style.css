@@ -1,22 +1,47 @@
-body{
+*{
     margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+ .container{
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto; 
+}
+/* header styles*/
+header{
+    background-color: white;
+    padding-top: 16px;
 }
 nav{
-    max-width: 1600px;
-    height: 92px;
+    
     display:flex;
     justify-content: space-between;
+}
+nav div img{
+   
+    padding-left: 120px;
+}
+nav .manu{
+    display:flex;
+    list-style: none;
+    justify-content: center;
     align-items: center;
-    margin:auto;
+    gap: 32px;
+    padding-right: 120px;
 }
-nav img{
-    padding: 16px 346px 16px 120px;
+ nav .manu li{
+    margin: o 15px;
+    justify-content: center;
+    
 }
-nav div{
-    font-family: 'Arial', sans-serif;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 20px;
-    color: #333333;
-    margin-right: 40px;
+nav .btn{
+    background-color: #30B868;
+
+
+}
+
+
+    
+
+
 }
